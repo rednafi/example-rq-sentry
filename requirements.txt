@@ -22,7 +22,7 @@ redis==8.1.0
     # via
     #   -r requirements.in
     #   rq
-rq==3.0.0
+rq==3.0.1
     # via -r requirements.in
 sentry-sdk==3.0.2
     # via -r requirements.in
